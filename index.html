@@ -69,6 +69,10 @@ nav .btn{padding:9px 20px;color:#fff;font-size:.9rem}
 .gallery{background:var(--ink);color:#fff}
 .tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;margin-top:30px}
 .tile{aspect-ratio:4/5;display:flex;align-items:flex-end;padding:22px;font:500 1.6rem var(--serif);border-radius:4px;color:#fff;background-size:cover;background-position:center}
+.video-tile{position:relative;overflow:hidden}
+.video-tile video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.video-tile::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 55%,rgba(14,10,16,.75))}
+.video-tile span{position:relative;z-index:1}
 .note{margin-top:18px;color:#bfa9c9;font-size:.9rem}
 /* why */
 .why ul{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:34px;margin-top:32px}
